@@ -243,7 +243,6 @@ const App = {
                 );
 
                 // Show reconstructed waveform
-                document.getElementById('showReconstructed').checked = true;
                 ChartManager.setWaveformVisibility(1, true);
 
                 console.log('Reconstruction complete');
